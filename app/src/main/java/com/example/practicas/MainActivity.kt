@@ -55,9 +55,9 @@ class MainActivity : ComponentActivity() {
             PRACTICASTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    color = MaterialTheme.colorScheme.background
+                    color = Color(0x805C2D15)
                 ) {
-                    Inicio()//mandar llamar la funcion
+                    Inicio()
 
                 }
 
@@ -69,57 +69,9 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Inicio() {
     var texto1 by remember { mutableStateOf("") }
-    var texto2 by remember { mutableStateOf("") }
+    var isr by remember { mutableStateOf("") }
     var salBruto by remember { mutableStateOf("") }
     var resultado by remember { mutableStateOf("") }
-    /*   val context= LocalContext.current
-    var ValorA by remember { mutableStateOf("") }
-    var ValorB by remember { mutableStateOf("") }
-    var Resultado by remember { mutableStateOf("") }
-    Column(
-        modifier = Modifier.fillMaxSize(),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ){
-        Row(Modifier.padding(16.dp)){
-            OutlinedTextField(
-                value=ValorA,
-                label={Text("Valor A")},
-                onValueChange ={ValorA=it}
-            )
-        }
-        Row(Modifier.padding(16.dp)){
-            OutlinedTextField(
-                value=ValorB,
-                label={Text("Valor B")},
-                onValueChange ={ValorB=it}
-            )
-        }
-        Row(
-            Modifier.align(Alignment.CenterHorizontally)
-        ){
-            OutlinedButton(onClick = { /*TODO*/
-                val a = ValorA.toInt()
-                val b = ValorB.toInt()
-                val c = a+b
-                Resultado = c.toString()
-            }) {
-                Text(text = "Enviar")
-            }
-        }
-        Row(
-            Modifier.align(Alignment.CenterHorizontally)
-        ){
-            OutlinedTextField(
-                value=Resultado,
-                label={Text("Resultado")},
-                onValueChange ={Resultado=it}
-            )
-        }
-    }
-
-     */
-
 
     Column(
         modifier = Modifier.fillMaxSize(),
@@ -160,32 +112,95 @@ fun Inicio() {
                 placeholder = { Text(text = "Escribe tu ingreso quincenal") }
             )
         }
-     /*  Row(Modifier.padding(16.dp)){
-            OutlinedTextField(
-                value=salBruto,
-                label={Text("Escribe tu ingreso quincenal")},
-                onValueChange ={salBruto=it}
-            )
-        }*/
+
+        Row(modifier = Modifier.padding(20.dp, 5.dp, 20.dp, 20.dp)) {
+            Button(
+                onClick = {
+                    val sBruto = salBruto.toDouble()
+                    var isr1: Double = 0.0
+                    var res = 0.0
+                    var lInferior: Double = 0.0
+                    var porcentaje: Double = 0.0
+                    var cuota: Double = 0.0
+
+                    when (sBruto) {
+                        in 0.01..368.10 -> {
+                            lInferior = 0.01
+                            porcentaje = 1.92
+                            cuota = 0.00
+                        }
+                        in 368.11..3124.35 -> {
+                            lInferior = 368.11
+                            porcentaje = 6.40
+                            cuota = 7.05
+                        }
+                        in 3124.36..5490.75 -> {
+                            lInferior = 3124.36
+                            porcentaje = 10.88
+                            cuota = 183.45
+                        }
+                        in 5490.76..6382.80 -> {
+                            lInferior = 5490.76
+                            porcentaje = 16.00
+                            cuota = 441.00
+                        }
+                        in 6382.81..7641.90 -> {
+                            lInferior = 6382.81
+                            porcentaje = 17.92
+                            cuota = 583.65
+                        }
+                        in 7641.91..15412.80 -> {
+                            lInferior = 7641.91
+                            porcentaje = 21.36
+                            cuota = 809.25
+                        }
+                        in 15412.81..24292.65 -> {
+                            lInferior = 15412.81
+                            porcentaje = 23.52
+                            cuota = 2469.15
+                        }
+                        in 24292.66..46378.50 -> {
+                            lInferior = 24292.66
+                            porcentaje = 30.00
+                            cuota = 4557.75
+                        }
+                        in 46378.51..61838.10 -> {
+                            lInferior = 46378.51
+                            porcentaje = 32.00
+                            cuota = 11183.40
+                        }
+                        in 61838.11..185514.30 -> {
+                            lInferior = 61838.11
+                            porcentaje = 34.00
+                            cuota = 16130.55
+                        }
+                        in 185514.31..250000.00 -> {
+                            lInferior = 185514.31
+                            porcentaje = 35.00
+                            cuota = 58180.35
+                        }
+                    }
+
+                    isr1 = ((sBruto - lInferior) * (porcentaje / 100)) + cuota
+                    res = sBruto - isr1
+                    isr = isr1.toString()
+                    resultado = res.toString()
+
+                },
+                shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color.Red, contentColor = Color.White)
 
 
-
-        Row(modifier = Modifier.padding(20.dp, 5.dp, 20.dp, 20.dp))
-        {
-            Button(onClick = {}, shape = RoundedCornerShape(20.dp)) {
+            ) {
                 Text(text = "CALCULAR")
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 10.dp, 0.dp, 30.dp)) {
-            //textfield sencillo
-            Text(
-                text = " ISR",
-                fontSize = 25.sp,
-            )
-            TextField(
-                value = texto1, onValueChange = { nuevoTexto ->
-                    texto1 = nuevoTexto
-                }
+
+        Row(modifier = Modifier.padding(0.dp, 0.dp, 0.dp, 10.dp)) {
+            OutlinedTextField(
+                value = isr,
+                label = { Text("ISR") },
+                onValueChange = { isr = it }
             )
         }
         Row(
@@ -197,7 +212,7 @@ fun Inicio() {
         ) {
             OutlinedTextField(
                 value = resultado,
-                label = { Text("Resultado") },
+                label = { Text("SALARIO NETO") },
                 onValueChange = { resultado = it }
             )
         }
@@ -206,6 +221,8 @@ fun Inicio() {
     }
 
 }
+
+
 
 
 
