@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -69,6 +70,7 @@ class MainActivity : ComponentActivity() {
 fun Inicio() {
     var texto1 by remember { mutableStateOf("") }
     var texto2 by remember { mutableStateOf("") }
+    var salBruto by remember { mutableStateOf("") }
     var resultado by remember { mutableStateOf("") }
     /*   val context= LocalContext.current
     var ValorA by remember { mutableStateOf("") }
@@ -154,18 +156,24 @@ fun Inicio() {
         Row(modifier = Modifier.padding(0.dp, 10.dp, 0.dp, 30.dp)) {
             TextField(
                 //con label y placeholder
-                value = texto2, onValueChange = { texto2 = it },
+                value = salBruto, onValueChange = { salBruto = it },
                 placeholder = { Text(text = "Escribe tu ingreso quincenal") }
             )
         }
+     /*  Row(Modifier.padding(16.dp)){
+            OutlinedTextField(
+                value=salBruto,
+                label={Text("Escribe tu ingreso quincenal")},
+                onValueChange ={salBruto=it}
+            )
+        }*/
 
 
 
-        Row(modifier = Modifier.padding(20.dp, 10.dp, 20.dp, 20.dp))
+        Row(modifier = Modifier.padding(20.dp, 5.dp, 20.dp, 20.dp))
         {
-            Button(onClick = {})
-            {
-                Text(text = "Boton Simple")
+            Button(onClick = {}, shape = RoundedCornerShape(20.dp)) {
+                Text(text = "CALCULAR")
             }
         }
         Row(modifier = Modifier.padding(0.dp, 10.dp, 0.dp, 30.dp)) {
