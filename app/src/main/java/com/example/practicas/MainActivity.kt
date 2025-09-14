@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -36,6 +37,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.practicas.ui.theme.PRACTICASTheme
 import org.w3c.dom.Text
 
@@ -65,63 +67,291 @@ fun Inicio() {
     var ValorB by remember { mutableStateOf("") }
     var Resultado by remember { mutableStateOf("") }
     Column(
-        modifier = Modifier.size(30.dp, 50.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
+        modifier = Modifier.padding(30.dp, 400.dp, 0.dp, 0.dp),
+       // verticalArrangement = Arrangement.Center,
+      //  horizontalAlignment = Alignment.CenterHorizontally
     ){
-        Row(){
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
                 },
-                border = BorderStroke(1.dp, Color(0xFFED6D2F)),
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
-
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(250.dp,60.dp)
+            ) {
+                Text(text = "ac", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+               // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+               // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
                 modifier = Modifier.size(60.dp,60.dp)
             ) {
-                Text(text = "1", color = Color.White)
+                Text(text = "7", color = Color.White, fontSize = 25.sp)
             }
         }
-        Row(Modifier.padding(16.dp)){
-            OutlinedTextField(
-                value=ValorB,
-                label={Text("Valor B")},
-                onValueChange ={ValorB=it}
-            )
-        }
-        Row(
-            Modifier.align(Alignment.CenterHorizontally)
-        ){
-            OutlinedButton(onClick = { /*TODO*/
-                val a = ValorA.toInt()
-                val b = ValorB.toInt()
-                val c = a+b
-                Resultado = c.toString()
-            }) {
-                Text(text = "Enviar")
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "4", color = Color.White, fontSize = 25.sp)
             }
         }
-        Row(
-            Modifier.align(Alignment.CenterHorizontally)
-        ){
-            OutlinedTextField(
-                value=Resultado,
-                label={Text("Resultado")},
-                onValueChange ={Resultado=it}
-            )
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "1", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(150.dp,60.dp)
+            ) {
+                Text(text = "0", color = Color.White, fontSize = 25.sp)
+            }
+        }
+
+    }
+
+    Column(modifier = Modifier.padding(100.dp, 400.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 130.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "8", color = Color.White, fontSize = 25.sp)
+            }
+        }
+
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "5", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "2", color = Color.White, fontSize = 25.sp)
+            }
+        }
+
+    }
+
+    Column(modifier = Modifier.padding(200.dp, 400.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 130.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "9", color = Color.White, fontSize = 25.sp)
+            }
+        }
+
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "6", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "3", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = ".", color = Color.White, fontSize = 25.sp)
+            }
         }
     }
-    Column(modifier = Modifier.size(50.dp, 30.dp)){
-        Row(
-            Modifier.align(Alignment.CenterHorizontally)
-        ){
-            OutlinedTextField(
-                value=Resultado,
-                label={Text("Resultado")},
-                onValueChange ={Resultado=it}
-            )
+
+    Column(modifier = Modifier.padding(300.dp, 400.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "/", color = Color.White, fontSize = 25.sp)
+            }
+        }
+
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "x", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "+", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "-", color = Color.White, fontSize = 25.sp)
+            }
+        }
+        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFF7D7974)),
+                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+                // shape = RoundedCornerShape(20.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF7D7974),
+                    contentColor = Color.White
+                ),
+                modifier = Modifier.size(60.dp, 60.dp)
+            ) {
+                Text(text = "=", color = Color.White, fontSize = 25.sp)
+            }
         }
     }
+
 }
 
 
