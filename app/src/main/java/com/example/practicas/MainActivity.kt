@@ -49,7 +49,7 @@ class MainActivity : ComponentActivity() {
             PRACTICASTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    color = MaterialTheme.colorScheme.background
+                    color = Color.Black
                 ) {
                     Inicio()
 
@@ -66,12 +66,15 @@ fun Inicio() {
     var ValorA by remember { mutableStateOf("") }
     var ValorB by remember { mutableStateOf("") }
     var Resultado by remember { mutableStateOf("") }
+    Row(modifier = Modifier.padding(30.dp, 270.dp, 0.dp, 0.dp),){
+        Text("cero", fontSize = 60.sp, color = Color.White)
+    }
     Column(
-        modifier = Modifier.padding(30.dp, 400.dp, 0.dp, 0.dp),
+        modifier = Modifier.padding(30.dp, 350.dp, 0.dp, 0.dp),
        // verticalArrangement = Arrangement.Center,
       //  horizontalAlignment = Alignment.CenterHorizontally
     ){
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+        Row(modifier = Modifier.padding(0.dp, 0.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -80,12 +83,12 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(250.dp,60.dp)
+                modifier = Modifier.size(260.dp,80.dp)
             ) {
-                Text(text = "ac", color = Color.White, fontSize = 25.sp)
+                Text(text = "ac", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -94,12 +97,12 @@ fun Inicio() {
                // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "7", color = Color.White, fontSize = 25.sp)
+                Text(text = "7", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -108,12 +111,12 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "4", color = Color.White, fontSize = 25.sp)
+                Text(text = "4", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -122,12 +125,12 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "1", color = Color.White, fontSize = 25.sp)
+                Text(text = "1", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -136,16 +139,16 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(150.dp,60.dp)
+                modifier = Modifier.size(160.dp,80.dp)
             ) {
-                Text(text = "0", color = Color.White, fontSize = 25.sp)
+                Text(text = "0", color = Color.White, fontSize = 35.sp)
             }
         }
 
     }
 
-    Column(modifier = Modifier.padding(100.dp, 400.dp, 0.dp, 0.dp)) {
-        Row(modifier = Modifier.padding(0.dp, 130.dp, 0.dp, 0.dp)){
+    Column(modifier = Modifier.padding(130.dp, 350.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 95.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -154,13 +157,13 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "8", color = Color.White, fontSize = 25.sp)
+                Text(text = "8", color = Color.White, fontSize = 35.sp)
             }
         }
 
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -172,12 +175,12 @@ fun Inicio() {
                     containerColor = Color(0xFF7D7974),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "5", color = Color.White, fontSize = 25.sp)
+                Text(text = "5", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -189,16 +192,16 @@ fun Inicio() {
                     containerColor = Color(0xFF7D7974),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "2", color = Color.White, fontSize = 25.sp)
+                Text(text = "2", color = Color.White, fontSize = 35.sp)
             }
         }
 
     }
 
-    Column(modifier = Modifier.padding(200.dp, 400.dp, 0.dp, 0.dp)) {
-        Row(modifier = Modifier.padding(0.dp, 130.dp, 0.dp, 0.dp)){
+    Column(modifier = Modifier.padding(230.dp, 350.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 95.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -207,13 +210,13 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "9", color = Color.White, fontSize = 25.sp)
+                Text(text = "9", color = Color.White, fontSize = 35.sp)
             }
         }
 
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -225,12 +228,12 @@ fun Inicio() {
                     containerColor = Color(0xFF7D7974),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "6", color = Color.White, fontSize = 25.sp)
+                Text(text = "6", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -242,12 +245,12 @@ fun Inicio() {
                     containerColor = Color(0xFF7D7974),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "3", color = Color.White, fontSize = 25.sp)
+                Text(text = "3", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -259,15 +262,15 @@ fun Inicio() {
                     containerColor = Color(0xFF7D7974),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = ".", color = Color.White, fontSize = 25.sp)
+                Text(text = ".", color = Color.White, fontSize = 35.sp)
             }
         }
     }
 
-    Column(modifier = Modifier.padding(300.dp, 400.dp, 0.dp, 0.dp)) {
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)){
+    Column(modifier = Modifier.padding(330.dp, 350.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 0.dp, 0.dp, 0.dp)){
             Button(
                 onClick = {
                     //codigo
@@ -275,14 +278,14 @@ fun Inicio() {
                 border = BorderStroke(1.dp, Color(0xFF7D7974)),
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7D7974), contentColor = Color.White),
-                modifier = Modifier.size(60.dp,60.dp)
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFF6514), contentColor = Color.White),
+                modifier = Modifier.size(80.dp,80.dp)
             ) {
-                Text(text = "/", color = Color.White, fontSize = 25.sp)
+                Text(text = "/", color = Color.White, fontSize = 35.sp)
             }
         }
 
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -291,15 +294,15 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF7D7974),
+                    containerColor = Color(0xFFFF6514),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "x", color = Color.White, fontSize = 25.sp)
+                Text(text = "x", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -308,15 +311,15 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF7D7974),
+                    containerColor = Color(0xFFFF6514),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "+", color = Color.White, fontSize = 25.sp)
+                Text(text = "+", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -325,15 +328,15 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF7D7974),
+                    containerColor = Color(0xFFFF6514),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "-", color = Color.White, fontSize = 25.sp)
+                Text(text = "-", color = Color.White, fontSize = 35.sp)
             }
         }
-        Row(modifier = Modifier.padding(0.dp, 30.dp, 0.dp, 0.dp)) {
+        Row(modifier = Modifier.padding(0.dp, 15.dp, 0.dp, 0.dp)) {
             Button(
                 onClick = {
                     //codigo
@@ -342,12 +345,12 @@ fun Inicio() {
                 // colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
                 // shape = RoundedCornerShape(20.dp),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFF7D7974),
+                    containerColor = Color(0xFFFF6514),
                     contentColor = Color.White
                 ),
-                modifier = Modifier.size(60.dp, 60.dp)
+                modifier = Modifier.size(80.dp, 80.dp)
             ) {
-                Text(text = "=", color = Color.White, fontSize = 25.sp)
+                Text(text = "=", color = Color.White, fontSize = 35.sp)
             }
         }
     }
