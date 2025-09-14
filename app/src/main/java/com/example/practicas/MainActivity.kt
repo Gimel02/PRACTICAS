@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -48,7 +49,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    Inicio()//mandar llamar la funcion
+                    Inicio()
 
                 }
 
@@ -64,16 +65,22 @@ fun Inicio() {
     var ValorB by remember { mutableStateOf("") }
     var Resultado by remember { mutableStateOf("") }
     Column(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier.size(30.dp, 50.dp),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ){
-        Row(Modifier.padding(16.dp)){
-            OutlinedTextField(
-                value=ValorA,
-                label={Text("Valor A")},
-                onValueChange ={ValorA=it}
-            )
+        Row(){
+            Button(
+                onClick = {
+                    //codigo
+                },
+                border = BorderStroke(1.dp, Color(0xFFED6D2F)),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Gray),
+
+                modifier = Modifier.size(60.dp,60.dp)
+            ) {
+                Text(text = "1", color = Color.White)
+            }
         }
         Row(Modifier.padding(16.dp)){
             OutlinedTextField(
@@ -94,6 +101,17 @@ fun Inicio() {
                 Text(text = "Enviar")
             }
         }
+        Row(
+            Modifier.align(Alignment.CenterHorizontally)
+        ){
+            OutlinedTextField(
+                value=Resultado,
+                label={Text("Resultado")},
+                onValueChange ={Resultado=it}
+            )
+        }
+    }
+    Column(modifier = Modifier.size(50.dp, 30.dp)){
         Row(
             Modifier.align(Alignment.CenterHorizontally)
         ){
