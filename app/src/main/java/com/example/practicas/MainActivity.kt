@@ -444,7 +444,8 @@ fun Inicio() {
                         ValorA = Resultado
                         ValorB = ""
 
-
+//
+                        //
                     }
                 },
                 border = BorderStroke(1.dp, Color(0xFF7D7974)),
