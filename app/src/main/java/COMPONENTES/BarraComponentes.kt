@@ -13,18 +13,18 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun TitleBar (name:String){
-    Text(text=name, fontSize = (25.sp),
+    Text(text=name, fontSize = (30.sp),
         color = Color.White)
 }
 
 @Composable
 fun ActionButton(){
     FloatingActionButton(onClick={},
-        //containerColor = Color.Black,
-        //contentColor = Color.DarkGray
+        containerColor = Color.Yellow,
+        contentColor = Color.Magenta
     ) {
-        //Icon(imageVector = Icons.Default.Add,
-       //     contentDescription = "Mas")
+        Icon(imageVector = Icons.Default.Add,
+            contentDescription = "Mas")
     }
 }
 
