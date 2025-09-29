@@ -95,19 +95,8 @@ fun ContenidoMenu(navController: NavController) {  //, id: Int
     val id=1
 
     Box(
-        modifier = Modifier.padding(0.dp, 115.dp, 0.dp, 10.dp)
+        modifier = Modifier.padding(40.dp, 115.dp, 40.dp, 40.dp)
     ) {
-    /*    Image(
-
-            painter = painterResource(R.drawable.medallas),
-            contentDescription = null,
-            modifier = Modifier
-                .width(445.dp)
-                .height(920.dp),
-            contentScale = ContentScale.Crop
-        )
-
-     */
         Row(
             modifier = Modifier.padding(0.dp, 0.dp, 0.dp, 0.dp),
         ) {
@@ -124,8 +113,8 @@ fun ContenidoMenu(navController: NavController) {  //, id: Int
                     contentColor = Color.White
                 ),
                 modifier = Modifier
-                    .width(275.dp)
-                    .height(80.dp)
+                    .width(500.dp)
+                    .height(100.dp)
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(
@@ -134,7 +123,7 @@ fun ContenidoMenu(navController: NavController) {  //, id: Int
                         modifier = Modifier.size(40.dp)
                     )
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("¿Que son?", fontSize = 25.sp)
+                    Text("¿QUÉ SON?", fontSize = 25.sp)
                 }
             }
         }
@@ -155,8 +144,8 @@ fun ContenidoMenu(navController: NavController) {  //, id: Int
                     contentColor = Color.White
                 ),
                 modifier = Modifier
-                    .width(275.dp)
-                    .height(80.dp)
+                    .width(500.dp)
+                    .height(100.dp)
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(

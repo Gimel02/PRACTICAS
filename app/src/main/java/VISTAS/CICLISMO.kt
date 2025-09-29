@@ -46,31 +46,23 @@ fun CICLISMO(navController: NavController) {
                 ),
                 navigationIcon= {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
-                        navController.navigate("Home")
+                        navController.navigate("Deportes")
                     }
-                    //     MainIconButton(icon = Icons.Default.ArrowForward) {
-                    //       // ir para adelante
-                    // }
                 }
             )
         }
     ) { innerPadding ->
         Box(
             modifier = Modifier
-                //.fillMaxSize()
                 .background(
-                    // Brush.linearGradient(
-                    //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFF197817),
-                            Color(0xFF5CDB99)
-
-
+                            Color(0xFF00C853),
+                            Color(0xFF64DD17)
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
             ContenidoCICLISMO(navController)
         }
@@ -79,7 +71,6 @@ fun CICLISMO(navController: NavController) {
 
 @Composable
 fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
-    val fuente1 = FontFamily(Font(R.font.fuente1, FontWeight.Normal))
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
@@ -95,8 +86,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o7),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -104,8 +95,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p7),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -114,8 +105,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b7),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -129,8 +120,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o8),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -138,8 +129,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p8),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -148,8 +139,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b8),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -163,8 +154,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o9),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -172,8 +163,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p9),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -182,8 +173,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b9),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -197,8 +188,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o10),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -206,8 +197,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p10),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -216,8 +207,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b10),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -231,8 +222,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o11),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -240,8 +231,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p11),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -250,8 +241,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b11),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -265,8 +256,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o12),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -274,8 +265,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p12),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -284,8 +275,8 @@ fun ContenidoCICLISMO(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b12),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }

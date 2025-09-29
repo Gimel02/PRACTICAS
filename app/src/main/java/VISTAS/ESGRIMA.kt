@@ -46,27 +46,19 @@ fun ESGRIMA(navController: NavController) {
                 ),
                 navigationIcon= {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
-                        navController.navigate("Home")
+                        navController.navigate("Deportes")
                     }
-                    //     MainIconButton(icon = Icons.Default.ArrowForward) {
-                    //       // ir para adelante
-                    // }
                 }
             )
         }
     ) { innerPadding ->
         Box(
             modifier = Modifier
-                //.fillMaxSize()
                 .background(
-                    // Brush.linearGradient(
-                    //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFFA1A6A1),
-                            Color(0xFF5E4E49)
-
-
+                            Color(0xFFBDBDBD),
+                            Color(0xFFEDEDED)
                         )
                     )
                 )

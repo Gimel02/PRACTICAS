@@ -36,6 +36,21 @@ fun NavManejador(){
         composable ("Informacion"){
             Informacion(navController)
         }
+        composable ("ATLETISMO"){
+            ATLETISMO(navController)
+        }
+        composable("CICLISMO"){
+            CICLISMO(navController)
+        }
+        composable("ESGRIMA"){
+            ESGRIMA(navController)
+        }
+        composable("NATACION"){
+            NATACION(navController)
+        }
+        composable ("REMO"){
+            REMO(navController)
+        }
 
     }
 }

@@ -46,7 +46,7 @@ fun REMO(navController: NavController) {
                 ),
                 navigationIcon= {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
-                        navController.navigate("Home")
+                        navController.navigate("Deportes")
                     }
                     //     MainIconButton(icon = Icons.Default.ArrowForward) {
                     //       // ir para adelante

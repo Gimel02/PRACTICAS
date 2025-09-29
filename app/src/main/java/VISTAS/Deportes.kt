@@ -55,7 +55,7 @@ fun Deportes(navController: NavController) {
                 ),
                 navigationIcon= {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
-                        navController.navigate("Home")
+                        navController.navigate("Principal")
                     }
                 }
             )
@@ -69,11 +69,8 @@ fun Deportes(navController: NavController) {
                     //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFFD4D927),
-                            Color(0xFF2A5298),
-                            Color(0xFF51D134),
-                            Color(0xFFD13434)
-
+                            Color(0xFFBFA049),
+                            Color(0xFFDEB33A)
                         )
                     )
                 )
@@ -93,11 +90,22 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         item {
-           Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFFE0E38F))){
+            Box(
+                modifier = Modifier
+                    .size(400.dp, 110.dp)
+                    .background(
+                        Brush.linearGradient(
+                            colors = listOf(
+                                Color(0xFFFF8A00),
+                                Color(0xFFFF3B30)
+                            )
+                        )
+                    )
+            ) {
                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                 //   TextView("Atletismo");
                    Button(
-                       onClick = {  },
+                       onClick = { navController.navigate("ATLETISMO") },
                        elevation = ButtonDefaults.buttonElevation(
                            defaultElevation = 10.dp,
                            pressedElevation = 15.dp,
@@ -126,44 +134,12 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                }
            }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFFE39D8F))){
-                Column(modifier = Modifier.padding(start = 13.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
-                    //   TextView("Atletismo");
-                    Button(
-                        onClick = {  },
-                        elevation = ButtonDefaults.buttonElevation(
-                            defaultElevation = 10.dp,
-                            pressedElevation = 15.dp,
-                            disabledElevation = 0.dp
-                        ),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = Color.Black,
-                            contentColor = Color.White
-                        ),
-                        modifier = Modifier
-                            .width(283.dp)
-                            .height(80.dp)
-
-                    ) {
-                        Text("BALONCESTO", fontFamily = fuente1, fontSize = 30.sp)
-                    }
-                }
-                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
-                    Image(
-                        painter = painterResource(R.drawable.baloncesto),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(200.dp)
-                            .height(200.dp)
-                    )
-                }
-
-            }
-            Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF99E38F))){
+            Box(
+                modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF00C853), Color(0xFF64DD17))))
+            ) {
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
-                        onClick = {  },
+                        onClick = { navController.navigate("CICLISMO") },
                         elevation = ButtonDefaults.buttonElevation(
                             defaultElevation = 10.dp,
                             pressedElevation = 15.dp,
@@ -193,10 +169,10 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFFBFC4B7))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
-                        onClick = {  },
+                        onClick = { navController.navigate("ESGRIMA") },
                         elevation = ButtonDefaults.buttonElevation(
                             defaultElevation = 10.dp,
                             pressedElevation = 15.dp,
@@ -225,7 +201,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -257,7 +233,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFFF77A9), Color(0xFF7C4DFF))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -290,7 +266,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF0277BD), Color(0xFF80DEEA))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -323,7 +299,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -356,7 +332,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF141E30), Color(0xFF243B55))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -389,10 +365,10 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF2193b0), Color(0xFF6dd5ed))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
-                        onClick = {  },
+                        onClick = { navController.navigate("NATACION") },
                         elevation = ButtonDefaults.buttonElevation(
                             defaultElevation = 10.dp,
                             pressedElevation = 15.dp,
@@ -421,7 +397,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4facfe), Color(0xFF00f2fe))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -454,10 +430,10 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
 
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF3CA55C), Color(0xFFB5AC49))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
-                        onClick = {  },
+                        onClick = { navController.navigate("REMO") },
                         elevation = ButtonDefaults.buttonElevation(
                             defaultElevation = 10.dp,
                             pressedElevation = 15.dp,
@@ -486,7 +462,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4FC3F7), Color(0xFF26C6DA))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -504,7 +480,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                             .height(80.dp)
 
                     ) {
-                        Text("SALTOS", fontFamily = fuente1, fontSize = 40.sp)
+                        Text("CLAVADOS", fontFamily = fuente1, fontSize = 40.sp)
                     }
                 }
                 Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
@@ -518,7 +494,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFD32F2F), Color(0xFF1565C0))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -536,7 +512,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                             .height(80.dp)
 
                     ) {
-                        Text("TENIS", fontFamily = fuente1, fontSize = 40.sp)
+                        Text("BOXEO", fontFamily = fuente1, fontSize = 40.sp)
                     }
                 }
                 Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
@@ -550,7 +526,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -582,7 +558,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box(modifier = Modifier.size(400.dp, 110.dp).background(Color(0xFF2A5298))){
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFFFD700), Color(0xFFFF3B30))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = {  },
@@ -600,7 +576,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                             .height(80.dp)
 
                     ) {
-                        Text("WATERPOLO", fontFamily = fuente1, fontSize = 33.sp)
+                        Text("ARQUERIA", fontFamily = fuente1, fontSize = 33.sp)
                     }
                 }
                 Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
