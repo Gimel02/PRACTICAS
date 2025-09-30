@@ -62,7 +62,7 @@ fun ESGRIMA(navController: NavController) {
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
             ContenidoESGRIMA(navController)
         }
@@ -87,8 +87,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -96,8 +96,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -106,8 +106,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -121,8 +121,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -130,8 +130,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -140,8 +140,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -155,8 +155,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -164,8 +164,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -174,8 +174,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -189,8 +189,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -198,8 +198,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -208,8 +208,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -223,8 +223,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -232,8 +232,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -242,8 +242,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -257,8 +257,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -266,8 +266,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -276,8 +276,8 @@ fun ContenidoESGRIMA(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }

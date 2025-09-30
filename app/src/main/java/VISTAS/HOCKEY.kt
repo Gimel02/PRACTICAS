@@ -26,9 +26,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.text.font.Font
-import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.practicas.R
@@ -36,11 +33,11 @@ import com.example.practicas.R
 @OptIn(ExperimentalMaterial3Api::class)
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @Composable
-fun TENIS(navController: NavController) {
+fun HOCKEY(navController: NavController) {
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
-                title = { TitleBar("TENIS") },
+                title = { TitleBar("HOCKEY") },
                 colors = TopAppBarDefaults.centerAlignedTopAppBarColors(
                     containerColor = Color.Black
                 ),
@@ -48,38 +45,29 @@ fun TENIS(navController: NavController) {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
                         navController.navigate("Deportes")
                     }
-                    //     MainIconButton(icon = Icons.Default.ArrowForward) {
-                    //       // ir para adelante
-                    // }
                 }
             )
         }
     ) { innerPadding ->
         Box(
             modifier = Modifier
-                //.fillMaxSize()
                 .background(
-                    // Brush.linearGradient(
-                    //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFFA1A6A1),
-                            Color(0xFF5E4E49)
-
-
+                            Color(0xFF0277BD),
+                            Color(0xFF80DEEA)
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
-            ContenidoTENIS(navController)
+            ContenidoHOCKEY(navController)
         }
     }
 }
 
 @Composable
-fun ContenidoTENIS(navController: NavController) {  //, id: Int
-    val fuente1 = FontFamily(Font(R.font.fuente1, FontWeight.Normal))
+fun ContenidoHOCKEY(navController: NavController) {  //, id: Int
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
@@ -95,8 +83,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -104,8 +92,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -114,8 +102,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -129,8 +117,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -138,8 +126,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -148,8 +136,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -163,8 +151,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -172,8 +160,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -182,8 +170,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -197,8 +185,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -206,8 +194,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -216,8 +204,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -231,8 +219,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -240,8 +228,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -250,8 +238,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -265,8 +253,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -274,8 +262,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -284,8 +272,8 @@ fun ContenidoTENIS(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }

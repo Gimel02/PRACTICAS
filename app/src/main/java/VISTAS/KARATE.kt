@@ -48,29 +48,21 @@ fun KARATE(navController: NavController) {
                     MainIconButton(icon = Icons.Default.ArrowBack) {
                         navController.navigate("Deportes")
                     }
-                    //     MainIconButton(icon = Icons.Default.ArrowForward) {
-                    //       // ir para adelante
-                    // }
                 }
             )
         }
     ) { innerPadding ->
         Box(
             modifier = Modifier
-                //.fillMaxSize()
                 .background(
-                    // Brush.linearGradient(
-                    //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFFA1A6A1),
-                            Color(0xFF5E4E49)
-
-
+                            Color(0xFF141E30),
+                            Color(0xFF243B55)
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
             ContenidoKARATE(navController)
         }
@@ -79,7 +71,6 @@ fun KARATE(navController: NavController) {
 
 @Composable
 fun ContenidoKARATE(navController: NavController) {  //, id: Int
-    val fuente1 = FontFamily(Font(R.font.fuente1, FontWeight.Normal))
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
@@ -95,8 +86,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -104,8 +95,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -114,8 +105,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b13),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -129,8 +120,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -138,8 +129,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -148,8 +139,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b14),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -163,8 +154,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -172,8 +163,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -182,8 +173,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b15),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -197,8 +188,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -206,8 +197,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -216,8 +207,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b16),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -231,8 +222,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -240,8 +231,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -250,8 +241,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b17),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -265,8 +256,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -274,8 +265,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -284,8 +275,8 @@ fun ContenidoKARATE(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b18),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }

@@ -1,12 +1,20 @@
 package NAVEGACION
 
+import VISTAS.ARQUERIA
 import VISTAS.ATLETISMO
+import VISTAS.BOXEO
 import VISTAS.CICLISMO
+import VISTAS.CLAVADOS
 import VISTAS.Deportes
 import VISTAS.ESGRIMA
+import VISTAS.GIMNASIA
+import VISTAS.HOCKEY
 import VISTAS.Informacion
+import VISTAS.JUDO
+import VISTAS.KARATE
 import VISTAS.Menu
 import VISTAS.NATACION
+import VISTAS.PATINAJE
 import VISTAS.Principal
 import VISTAS.REMO
 import android.icu.text.IDNA
@@ -51,6 +59,29 @@ fun NavManejador(){
         composable ("REMO"){
             REMO(navController)
         }
-
+        composable("GIMNASIA"){
+            GIMNASIA(navController)
+        }
+        composable("HOCKEY"){
+            HOCKEY(navController)
+        }
+        composable("KARATE"){
+            KARATE(navController)
+        }
+        composable("JUDO"){
+            JUDO(navController)
+        }
+        composable("PATINAJE"){
+            PATINAJE(navController)
+        }
+        composable("CLAVADOS"){
+            CLAVADOS(navController)
+        }
+        composable("BOXEO"){
+            BOXEO(navController)
+        }
+        composable("ARQUERIA"){
+            ARQUERIA(navController)
+        }
     }
 }

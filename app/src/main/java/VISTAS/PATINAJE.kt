@@ -40,7 +40,7 @@ fun PATINAJE(navController: NavController) {
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
-                title = { TitleBar("CLICLISMO") },
+                title = { TitleBar("PATINAJE") },
                 colors = TopAppBarDefaults.centerAlignedTopAppBarColors(
                     containerColor = Color.Black
                 ),
@@ -57,8 +57,8 @@ fun PATINAJE(navController: NavController) {
                 .background(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFF00C853),
-                            Color(0xFF64DD17)
+                            Color(0xFF4facfe),
+                            Color(0xFF00f2fe)
                         )
                     )
                 )
@@ -78,12 +78,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         item {
-            TextoCategoria("CROSS COUNTRY FEMENINO")
+            TextoCategoria("ESPADA INDIVIDUAL FEMENINA")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o7),
+                        painter = painterResource(R.drawable.o13),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -92,7 +92,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p7),
+                        painter = painterResource(R.drawable.p13),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -102,7 +102,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b7),
+                        painter = painterResource(R.drawable.b13),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -112,12 +112,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
             }
         }
         item {
-            TextoCategoria("CROSS COUNTRY MASCULINO")
+            TextoCategoria("ESPADA INDIVIDUAL MASCULINA")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o8),
+                        painter = painterResource(R.drawable.o14),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -126,7 +126,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p8),
+                        painter = painterResource(R.drawable.p14),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -136,7 +136,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b8),
+                        painter = painterResource(R.drawable.b14),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -146,12 +146,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
             }
         }
         item {
-            TextoCategoria("SPRINT FEMENINO")
+            TextoCategoria("FLORETE INDIVIDUAL FEMENINO")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o9),
+                        painter = painterResource(R.drawable.o15),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -160,7 +160,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p9),
+                        painter = painterResource(R.drawable.p15),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -170,7 +170,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b9),
+                        painter = painterResource(R.drawable.b15),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -180,12 +180,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
             }
         }
         item {
-            TextoCategoria("SPRINT MASCULINO")
+            TextoCategoria("FLORETE INDIVIDUAL MASCULINO")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o10),
+                        painter = painterResource(R.drawable.o16),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -194,7 +194,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p10),
+                        painter = painterResource(R.drawable.p16),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -204,7 +204,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b10),
+                        painter = painterResource(R.drawable.b16),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -214,12 +214,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
             }
         }
         item {
-            TextoCategoria("PARK FEMENINO")
+            TextoCategoria("SABLE INDIVIDUAL FEMENINO")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o11),
+                        painter = painterResource(R.drawable.o17),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -228,7 +228,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p11),
+                        painter = painterResource(R.drawable.p17),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -238,7 +238,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b11),
+                        painter = painterResource(R.drawable.b17),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -248,12 +248,12 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
             }
         }
         item {
-            TextoCategoria("PARK MASCULINO")
+            TextoCategoria("SABLE INDIVIDUAL MASCULINO")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
             ){
                 item{
                     Image(
-                        painter = painterResource(R.drawable.o12),
+                        painter = painterResource(R.drawable.o18),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -262,7 +262,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
                 }
                 item{
                     Image(
-                        painter = painterResource(R.drawable.p12),
+                        painter = painterResource(R.drawable.p18),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
@@ -272,7 +272,7 @@ fun ContenidoPATINAJE(navController: NavController) {  //, id: Int
 
                 item{
                     Image(
-                        painter = painterResource(R.drawable.b12),
+                        painter = painterResource(R.drawable.b18),
                         contentDescription = "AROS",
                         modifier = Modifier
                             .width(340.dp)
