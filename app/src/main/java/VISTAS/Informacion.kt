@@ -101,6 +101,7 @@ fun ContenidoInformacion(navController: NavController) {  //, id: Int
             Row(horizontalArrangement = Arrangement.Center){
                 TextView("OLIMPICOS")
             }
+
             Row(horizontalArrangement = Arrangement.Center){
                 Image(
                     painter = painterResource(R.drawable.olimpico),
@@ -138,14 +139,15 @@ fun ContenidoInformacion(navController: NavController) {  //, id: Int
                     )
                 }
                 Row(horizontalArrangement = Arrangement.Center){
-                    TextoInformacion("\"Citius, Altius, Fortius\"")
-                    
+                    TextoInformacion("      \"Citius, Altius, Fortius\"")
                 }
                 Row(horizontalArrangement = Arrangement.Center){
-                   
-                    TextoInformacion( "Mas rapido, mas alto, mas fuerte")
+                    TextoInformacion( "    \"Más rápido, más alto,\"")
                 }
-
+                Row(horizontalArrangement = Arrangement.Center){
+                    TextoInformacion( "            \"más fuerte\"")
+                }
+                Space(espacio = 70)
             }
         }
     }

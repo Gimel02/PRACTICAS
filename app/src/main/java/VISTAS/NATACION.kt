@@ -1,7 +1,9 @@
 package VISTAS
 
+import COMPONENTES.ActionButton
 import COMPONENTES.MainIconButton
 import COMPONENTES.TextoCategoria
+import COMPONENTES.TextoDeportes
 import COMPONENTES.TitleBar
 import android.annotation.SuppressLint
 import androidx.compose.foundation.Image
@@ -21,6 +23,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
@@ -32,6 +35,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.practicas.R
+import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalMaterial3Api::class)
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
@@ -53,6 +57,11 @@ fun NATACION(navController: NavController) {
                     // }
                 }
             )
+        },
+        floatingActionButton = {
+            ActionButton {
+                navController.navigate("Principal")
+            }
         }
     ) { innerPadding ->
         Box(
@@ -70,7 +79,7 @@ fun NATACION(navController: NavController) {
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
             ContenidoNATACION(navController)
         }
@@ -79,13 +88,32 @@ fun NATACION(navController: NavController) {
 
 @Composable
 fun ContenidoNATACION(navController: NavController) {  //, id: Int
-    val fuente1 = FontFamily(Font(R.font.fuente1, FontWeight.Normal))
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
-            .padding(top = 0.dp, start = 10.dp),
+            .padding(top = 0.dp, start = 5.dp, bottom = 10.dp, end = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
+        item{
+            LaunchedEffect(key1 = true) {
+                delay(8000)
+            }
+            Image(
+                painter = painterResource(R.drawable.natacion),
+                contentDescription = "AROS",
+                modifier = Modifier
+                    .width(500.dp)
+                    .height(500.dp)
+            )
+            TextoDeportes("La natación en los Juegos Olímpicos es un deporte tanto individual como colectivo en el que los nadadores impulsan su cuerpo a través del agua en una piscina al aire libre o cubierta utilizando uno de los siguientes estilos: estilo libre, espalda, braza o mariposa.\n")
+            Image(
+                painter = painterResource(R.drawable.barra),
+                contentDescription = "AROS",
+                modifier = Modifier
+                    .width(400.dp)
+                    .height(50.dp)
+            )
+        }
         item {
             TextoCategoria("1.500 m ESTILO LIBRE FEMINO")
             LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
@@ -95,8 +123,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o19),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -104,8 +132,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p19),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -114,8 +142,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b19),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -129,8 +157,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o20),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -138,8 +166,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p20),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -148,8 +176,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b20),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -163,8 +191,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o21),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -172,8 +200,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p21),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -182,8 +210,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b21),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -197,8 +225,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o22),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -206,8 +234,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p22),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -216,8 +244,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b22),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -231,8 +259,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o23),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -240,8 +268,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p23),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -250,8 +278,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b23),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }
@@ -265,8 +293,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.o24),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
                 item{
@@ -274,8 +302,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.p24),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
 
@@ -284,8 +312,8 @@ fun ContenidoNATACION(navController: NavController) {  //, id: Int
                         painter = painterResource(R.drawable.b24),
                         contentDescription = "AROS",
                         modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
+                            .width(340.dp)
+                            .height(340.dp)
                     )
                 }
             }

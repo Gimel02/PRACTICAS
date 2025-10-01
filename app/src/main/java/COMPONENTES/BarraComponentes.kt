@@ -2,6 +2,7 @@ package COMPONENTES
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Home
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -18,12 +19,13 @@ fun TitleBar (name:String){
 }
 
 @Composable
-fun ActionButton(){
-    FloatingActionButton(onClick={},
-        containerColor = Color.Yellow,
-        contentColor = Color.Magenta
+fun ActionButton(onClick: () -> Unit) {
+    FloatingActionButton(
+        onClick=onClick,
+        containerColor = Color.White,
+        contentColor = Color.Gray
     ) {
-        Icon(imageVector = Icons.Default.Add,
+        Icon(imageVector = Icons.Default.Home,
             contentDescription = "Mas")
     }
 }

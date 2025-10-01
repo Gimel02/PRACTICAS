@@ -1,5 +1,6 @@
 package VISTAS
 
+import COMPONENTES.ActionButton
 import COMPONENTES.MainIconButton
 import COMPONENTES.Space
 import COMPONENTES.TextView
@@ -59,6 +60,11 @@ fun Deportes(navController: NavController) {
                     }
                 }
             )
+        } ,
+        floatingActionButton = {
+            ActionButton {
+                navController.navigate("Principal")
+            }
         }
     ) { innerPadding ->
         Box(
@@ -69,12 +75,12 @@ fun Deportes(navController: NavController) {
                     //  Brush.horizontalGradient(
                     Brush.verticalGradient(
                         colors = listOf(
-                            Color(0xFFBFA049),
-                            Color(0xFFDEB33A)
+                            Color(0xFFFFFFFF),
+                            Color(0xFF000000)
                         )
                     )
                 )
-                .padding(innerPadding) // respeta el padding del Scaffold
+                .padding(innerPadding)
         ) {
             ContenidoDeportes(navController)
         }
@@ -86,7 +92,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
-            .padding(top = 10.dp, start = 10.dp, bottom = 10.dp),
+            .padding(top = 10.dp, start = 10.dp, bottom = 50.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         item {
@@ -133,6 +139,70 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                    )
                }
            }
+            Space(espacio=20)
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFFFD700), Color(0xFFFF3B30))))){
+                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
+                    Button(
+                        onClick = { navController.navigate("ARQUERIA")  },
+                        elevation = ButtonDefaults.buttonElevation(
+                            defaultElevation = 10.dp,
+                            pressedElevation = 15.dp,
+                            disabledElevation = 0.dp
+                        ),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        ),
+                        modifier = Modifier
+                            .width(280.dp)
+                            .height(80.dp)
+
+                    ) {
+                        Text("ARQUERIA", fontFamily = fuente1, fontSize = 33.sp)
+                    }
+                }
+                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
+                    Image(
+                        painter = painterResource(R.drawable.arqueria),
+                        contentDescription = "AROS",
+                        modifier = Modifier
+                            .width(200.dp)
+                            .height(200.dp)
+                    )
+                }
+            }
+            Space(espacio = 20)
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFD32F2F), Color(0xFF1565C0))))){
+                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
+                    Button(
+                        onClick = { navController.navigate("BOXEO") },
+                        elevation = ButtonDefaults.buttonElevation(
+                            defaultElevation = 10.dp,
+                            pressedElevation = 15.dp,
+                            disabledElevation = 0.dp
+                        ),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        ),
+                        modifier = Modifier
+                            .width(280.dp)
+                            .height(80.dp)
+
+                    ) {
+                        Text("BOXEO", fontFamily = fuente1, fontSize = 40.sp)
+                    }
+                }
+                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
+                    Image(
+                        painter = painterResource(R.drawable.boxeo),
+                        contentDescription = "AROS",
+                        modifier = Modifier
+                            .width(200.dp)
+                            .height(200.dp)
+                    )
+                }
+            }
             Space(espacio = 20)
             Box(
                 modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF00C853), Color(0xFF64DD17))))
@@ -167,6 +237,38 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                     )
                 }
 
+            }
+            Space(espacio = 20)
+            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4FC3F7), Color(0xFF26C6DA))))){
+                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
+                    Button(
+                        onClick = { navController.navigate("CLAVADOS") },
+                        elevation = ButtonDefaults.buttonElevation(
+                            defaultElevation = 10.dp,
+                            pressedElevation = 15.dp,
+                            disabledElevation = 0.dp
+                        ),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        ),
+                        modifier = Modifier
+                            .width(280.dp)
+                            .height(80.dp)
+
+                    ) {
+                        Text("CLAVADOS", fontFamily = fuente1, fontSize = 40.sp)
+                    }
+                }
+                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
+                    Image(
+                        painter = painterResource(R.drawable.salto),
+                        contentDescription = "AROS",
+                        modifier = Modifier
+                            .width(200.dp)
+                            .height(200.dp)
+                    )
+                }
             }
             Space(espacio = 20)
             Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
@@ -266,7 +368,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
 
             }
-            Space(espacio = 20)
+         /*   Space(espacio = 20)
             Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFBDBDBD), Color(0xFFEDEDED))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
@@ -298,8 +400,8 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                     )
                 }
 
-            }
-            Space(espacio = 20)
+            }*/
+           /* Space(espacio = 20)
             Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF141E30), Color(0xFF243B55))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
@@ -331,7 +433,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                     )
                 }
 
-            }
+            }*/
             Space(espacio = 20)
             Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF2193b0), Color(0xFF6dd5ed))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
@@ -365,7 +467,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                 }
             }
             Space(espacio = 20)
-            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4facfe), Color(0xFF00f2fe))))){
+         /*   Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4facfe), Color(0xFF00f2fe))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = { navController.navigate("PATINAJE")  },
@@ -396,9 +498,9 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                     )
                 }
 
-            }
-            Space(espacio = 20)
-            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF3CA55C), Color(0xFFB5AC49))))){
+            }*/
+          //  Space(espacio = 20)
+        /*    Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF3CA55C), Color(0xFFB5AC49))))){
                 Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
                     Button(
                         onClick = { navController.navigate("REMO") },
@@ -428,103 +530,7 @@ fun ContenidoDeportes(navController: NavController) {  //, id: Int
                             .height(200.dp)
                     )
                 }
-            }
-            Space(espacio = 20)
-            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFF4FC3F7), Color(0xFF26C6DA))))){
-                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
-                    Button(
-                        onClick = { navController.navigate("CLAVADOS") },
-                        elevation = ButtonDefaults.buttonElevation(
-                            defaultElevation = 10.dp,
-                            pressedElevation = 15.dp,
-                            disabledElevation = 0.dp
-                        ),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = Color.Black,
-                            contentColor = Color.White
-                        ),
-                        modifier = Modifier
-                            .width(280.dp)
-                            .height(80.dp)
-
-                    ) {
-                        Text("CLAVADOS", fontFamily = fuente1, fontSize = 40.sp)
-                    }
-                }
-                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
-                    Image(
-                        painter = painterResource(R.drawable.salto),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(200.dp)
-                            .height(200.dp)
-                    )
-                }
-            }
-            Space(espacio = 20)
-            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFD32F2F), Color(0xFF1565C0))))){
-                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
-                    Button(
-                        onClick = { navController.navigate("BOXEO") },
-                        elevation = ButtonDefaults.buttonElevation(
-                            defaultElevation = 10.dp,
-                            pressedElevation = 15.dp,
-                            disabledElevation = 0.dp
-                        ),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = Color.Black,
-                            contentColor = Color.White
-                        ),
-                        modifier = Modifier
-                            .width(280.dp)
-                            .height(80.dp)
-
-                    ) {
-                        Text("BOXEO", fontFamily = fuente1, fontSize = 40.sp)
-                    }
-                }
-                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
-                    Image(
-                        painter = painterResource(R.drawable.tenis),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(200.dp)
-                            .height(200.dp)
-                    )
-                }
-            }
-            Space(espacio = 20)
-            Box( modifier = Modifier.size(400.dp, 110.dp).background(Brush.linearGradient(colors = listOf(Color(0xFFFFD700), Color(0xFFFF3B30))))){
-                Column(modifier = Modifier.padding(start = 15.dp, top=15.dp, end=10.dp).size(300.dp, 110.dp)){
-                    Button(
-                        onClick = { navController.navigate("ARQUERIA")  },
-                        elevation = ButtonDefaults.buttonElevation(
-                            defaultElevation = 10.dp,
-                            pressedElevation = 15.dp,
-                            disabledElevation = 0.dp
-                        ),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = Color.Black,
-                            contentColor = Color.White
-                        ),
-                        modifier = Modifier
-                            .width(280.dp)
-                            .height(80.dp)
-
-                    ) {
-                        Text("ARQUERIA", fontFamily = fuente1, fontSize = 33.sp)
-                    }
-                }
-                Column(modifier = Modifier.padding(start = 300.dp, top=10.dp, end=10.dp).size(200.dp, 200.dp)){
-                    Image(
-                        painter = painterResource(R.drawable.waterpolo),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(200.dp)
-                            .height(200.dp)
-                    )
-                }
-            }
+            }*/
         }
     }
 }

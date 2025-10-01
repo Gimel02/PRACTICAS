@@ -1,7 +1,9 @@
 package VISTAS
 
+import COMPONENTES.ImagenesDeporte1
 import COMPONENTES.MainIconButton
 import COMPONENTES.TextoCategoria
+import COMPONENTES.TextoDeportes
 import COMPONENTES.TitleBar
 import android.annotation.SuppressLint
 import androidx.compose.foundation.Image
@@ -21,6 +23,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
@@ -32,6 +35,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.practicas.R
+import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalMaterial3Api::class)
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
@@ -79,217 +83,121 @@ fun REMO(navController: NavController) {
 
 @Composable
 fun ContenidoREMO(navController: NavController) {  //, id: Int
-    val fuente1 = FontFamily(Font(R.font.fuente1, FontWeight.Normal))
-    LazyColumn(
+   LazyColumn(
         modifier = Modifier
             .fillMaxSize()
-            .padding(top = 0.dp, start = 10.dp),
+            .padding(top = 0.dp, start = 5.dp, bottom = 10.dp, end = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        item {
-            TextoCategoria("CUATRO CON TIMONEL FEMENINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o19),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p19),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b19),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
+        item{
+            LaunchedEffect(key1 = true) {
+                delay(8000)
             }
+            Image(
+                painter = painterResource(R.drawable.remo),
+                contentDescription = "AROS",
+                modifier = Modifier
+                    .width(500.dp)
+                    .height(500.dp)
+            )
+            TextoDeportes("El remo consiste en propulsar una embarcación utilizando remos fijados a la misma. Se diferencia de otras disciplinas en que los remeros se sientan de espaldas a la dirección del movimiento, por lo que cruzan la línea de meta de espaldas.")
+            Image(
+                painter = painterResource(R.drawable.barra),
+                contentDescription = "AROS",
+                modifier = Modifier
+                    .width(400.dp)
+                    .height(50.dp)
+            )
         }
-        item {
-            TextoCategoria("CUATRO CON TIMONEL MASCULINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o20),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p20),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b20),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-            }
-        }
-        item {
-            TextoCategoria("CUADRUPLE SCULL FEMENINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o21),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p21),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b21),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-            }
-        }
-        item {
-            TextoCategoria("CUADRUPLE SCULL MASCULINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o22),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p22),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b22),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-            }
-        }
-        item {
-            TextoCategoria("DOBLE SCULL FEMENINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o23),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p23),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b23),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-            }
-        }
-        item {
-            TextoCategoria("DOBLE SCULL MASCULINO")
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
-            ){
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.o24),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.p24),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-
-                item{
-                    Image(
-                        painter = painterResource(R.drawable.b24),
-                        contentDescription = "AROS",
-                        modifier = Modifier
-                            .width(240.dp)
-                            .height(240.dp)
-                    )
-                }
-            }
-        }
-
+       item {
+           TextoCategoria("ESPADA INDIVIDUAL FEMENINA")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
+       item {
+           TextoCategoria("ESPADA INDIVIDUAL MASCULINA")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
+       item {
+           TextoCategoria("FLORETE INDIVIDUAL FEMENINO")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
+       item {
+           TextoCategoria("FLORETE INDIVIDUAL MASCULINO")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
+       item {
+           TextoCategoria("SABLE INDIVIDUAL FEMENINO")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
+       item {
+           TextoCategoria("SABLE INDIVIDUAL MASCULINO")
+           LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp),
+           ){
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+               item{
+                   ImagenesDeporte1(painter = painterResource(R.drawable.p13), descripcion = "Atletismo")
+               }
+           }
+       }
     }
 }
